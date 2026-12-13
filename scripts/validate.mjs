@@ -6,7 +6,7 @@ const rootDir = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const indexPath = resolve(rootDir, 'plugins.json')
 
 const requiredFields = ['id', 'name', 'author', 'description', 'owner', 'repo', 'version', 'filename', 'minVersion', 'type']
-const allowedTypes = new Set(['download', 'webui'])
+const allowedTypes = new Set(['download', 'webui', 'notification'])
 const semverReg = /^\d+\.\d+\.\d+([-.][0-9A-Za-z.]+)?$/
 
 let data

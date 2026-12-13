@@ -2,6 +2,7 @@
   "tags": [
     "下载器",
     "WebUI",
+    "通知",
     "官方"
   ],
   "plugins": [
@@ -19,6 +20,23 @@
       "homepage": "https://github.com/wushuo894/ani-rss-plugin",
       "tags": [
         "下载器",
+        "官方"
+      ]
+    },
+    {
+      "id": "ani-rss-plugin-feishu",
+      "name": "飞书机器人",
+      "author": "wushuo894",
+      "description": "飞书自定义群机器人通知插件，支持普通文本与签名校验。",
+      "owner": "wushuo894",
+      "repo": "ani-rss-plugin",
+      "version": "1.0.0",
+      "filename": "ani-rss-plugin-feishu.jar",
+      "minVersion": "4.0.0",
+      "type": "notification",
+      "homepage": "https://github.com/wushuo894/ani-rss-plugin",
+      "tags": [
+        "通知",
         "官方"
       ]
     }
