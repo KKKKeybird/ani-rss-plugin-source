@@ -2,6 +2,8 @@
 
 `ani-rss` 官方与社区插件源索引仓库，参考 `ani-rss-css` 的 `themes.json` 规范设计，提供统一的 `plugins.json` 清单供 `ani-rss` 检索、校验最低版本以及通过 GitHub Release 拉取与更新插件。
 
+默认线上索引地址：`https://ani-rss-plugin-source.wushuo.top/plugins.json`
+
 ## 目录结构
 
 ```text
@@ -17,7 +19,7 @@ ani-rss-plugin-source/
 
 ```json
 {
-  "tags": ["下载器", "官方"],
+  "tags": ["下载器", "WebUI", "通知", "官方"],
   "plugins": [
     {
       "id": "ani-rss-plugin-gopeed",
@@ -26,7 +28,7 @@ ani-rss-plugin-source/
       "description": "Gopeed（够快下载器）下载器插件，支持 Basic Auth 与 X-Api-Token 鉴权。",
       "owner": "wushuo894",
       "repo": "ani-rss-plugin",
-      "version": "4.0.0",
+      "version": "1.0.0",
       "filename": "ani-rss-plugin-gopeed.jar",
       "minVersion": "4.0.0",
       "type": "download",
@@ -45,16 +47,24 @@ ani-rss-plugin-source/
 | `description` | 是 | 插件简介 |
 | `owner` | 是 | GitHub 仓库所有者（用于查询 `releases/latest`） |
 | `repo` | 是 | GitHub 仓库名 |
-| `version` | 是 | 插件当前最新版本号（如 `4.0.0`，用于与本地已安装版本直接对比判断是否有更新） |
+| `version` | 是 | 插件当前最新版本号（如 `1.0.0`，用于与本地已安装版本直接对比判断是否有更新） |
 | `filename` | 是 | GitHub Release 附件文件名，必须以 `.jar` 结尾且与发布产物完全同名 |
 | `minVersion` | 是 | 要求的最低 `ani-rss` 版本（如 `4.0.0`） |
-| `type` | 是 | 插件类型，可选 `download`（下载器）或 `webui`（WebUI） |
+| `type` | 是 | 插件类型，可选 `download`（下载器）、`webui`（WebUI）、`notification`（通知） |
 | `homepage` | 否 | 插件主页或文档链接 |
 | `tags` | 是 | 分类标签列表，需在顶层 `tags` 中声明 |
 
+## 插件类型说明
+
+| `type` | 说明 | JAR 内要求 |
+| :--- | :--- | :--- |
+| `download` | 下载器插件 | 实现 `BaseDownload` 并标注 `@Component`，`plugin.json` 中设置 `"type": "download"` |
+| `notification` | 通知插件 | 实现 `BaseNotification` 并标注 `@Component`，`plugin.json` 中设置 `"type": "notification"` 并可通过 `params.fields` 声明配置表单 |
+| `webui` | WebUI 插件 | 前端构建产物位于 `META-INF/resources/`，`plugin.json` 中设置 `"type": "webui"`（同一时间仅生效一个 WebUI 插件，安装新插件会自动替换旧插件） |
+
 ## 提交第三方插件
 
-1. 确保你的插件 JAR 根目录包含合法的 `plugin.json`，并在 GitHub Release 上传与 `filename` 完全同名的 `.jar` 附件。
+1. 确保你的插件 JAR 根目录包含合法的 `plugin.json`（含 `type`、`version`、`minVersion` 等字段），并在 GitHub Release 上传与 `filename` 完全同名的 `.jar` 附件。
 2. Fork 本仓库并在 `plugins.json` 的 `plugins` 数组中添加插件信息。
 3. 本地运行校验脚本确认格式无误：
    ```bash
