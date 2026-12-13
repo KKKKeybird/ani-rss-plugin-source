@@ -5,7 +5,8 @@ import { fileURLToPath } from 'node:url'
 const rootDir = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const indexPath = resolve(rootDir, 'plugins.json')
 
-const requiredFields = ['id', 'name', 'author', 'description', 'owner', 'repo', 'version', 'filename', 'minVersion']
+const requiredFields = ['id', 'name', 'author', 'description', 'owner', 'repo', 'version', 'filename', 'minVersion', 'type']
+const allowedTypes = new Set(['download', 'webui'])
 const semverReg = /^\d+\.\d+\.\d+([-.][0-9A-Za-z.]+)?$/
 
 let data
@@ -42,6 +43,10 @@ for (const [index, plugin] of (data.plugins || []).entries()) {
       errors.push(`${prefix}: 存在重复的插件 id "${plugin.id}"`)
     }
     seenIds.add(plugin.id)
+  }
+
+  if (plugin?.type && !allowedTypes.has(plugin.type)) {
+    errors.push(`${prefix}: type "${plugin.type}" 不合法，可选值: ${[...allowedTypes].join(', ')}`)
   }
 
   if (plugin?.filename && !plugin.filename.endsWith('.jar')) {

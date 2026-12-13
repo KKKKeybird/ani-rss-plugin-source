@@ -29,6 +29,7 @@ ani-rss-plugin-source/
       "version": "4.0.0",
       "filename": "ani-rss-plugin-gopeed.jar",
       "minVersion": "4.0.0",
+      "type": "download",
       "homepage": "https://github.com/wushuo894/ani-rss-plugin",
       "tags": ["下载器", "官方"]
     }
@@ -47,6 +48,7 @@ ani-rss-plugin-source/
 | `version` | 是 | 插件当前最新版本号（如 `4.0.0`，用于与本地已安装版本直接对比判断是否有更新） |
 | `filename` | 是 | GitHub Release 附件文件名，必须以 `.jar` 结尾且与发布产物完全同名 |
 | `minVersion` | 是 | 要求的最低 `ani-rss` 版本（如 `4.0.0`） |
+| `type` | 是 | 插件类型，可选 `download`（下载器）或 `webui`（WebUI） |
 | `homepage` | 否 | 插件主页或文档链接 |
 | `tags` | 是 | 分类标签列表，需在顶层 `tags` 中声明 |
 

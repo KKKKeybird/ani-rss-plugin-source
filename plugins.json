@@ -15,6 +15,7 @@
       "version": "1.0.0",
       "filename": "ani-rss-plugin-gopeed.jar",
       "minVersion": "4.0.0",
+      "type": "download",
       "homepage": "https://github.com/wushuo894/ani-rss-plugin",
       "tags": [
         "下载器",
