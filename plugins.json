@@ -1,0 +1,24 @@
+{
+  "tags": [
+    "下载器",
+    "官方"
+  ],
+  "plugins": [
+    {
+      "id": "ani-rss-plugin-gopeed",
+      "name": "Gopeed",
+      "author": "wushuo894",
+      "description": "Gopeed（够快下载器）下载器插件，支持 Basic Auth 与 X-Api-Token 鉴权。",
+      "owner": "wushuo894",
+      "repo": "ani-rss-plugin",
+      "version": "4.0.0",
+      "filename": "ani-rss-plugin-gopeed.jar",
+      "minVersion": "4.0.0",
+      "homepage": "https://github.com/wushuo894/ani-rss-plugin",
+      "tags": [
+        "下载器",
+        "官方"
+      ]
+    }
+  ]
+}
