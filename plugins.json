@@ -194,6 +194,23 @@
       ]
     },
     {
+      "id": "ani-rss-plugin-desktop",
+      "name": "桌面端系统通知",
+      "author": "wushuo894",
+      "description": "通过 ani-rss-desktop 弹出 macOS / Windows / Linux 原生系统通知，零配置自动连接桌面端，支持附带番剧封面与静音模式。",
+      "owner": "wushuo894",
+      "repo": "ani-rss-plugin",
+      "version": "1.0.0",
+      "filename": "ani-rss-plugin-desktop.jar",
+      "minVersion": "4.0.0",
+      "type": "notification",
+      "homepage": "https://github.com/wushuo894/ani-rss-plugin",
+      "tags": [
+        "通知",
+        "官方"
+      ]
+    },
+    {
       "id": "ani-rss-plugin-webui-acg",
       "name": "二次元 WebUI",
       "author": "zzzwannasleep",
