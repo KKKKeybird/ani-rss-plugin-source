@@ -39,6 +39,23 @@
         "通知",
         "官方"
       ]
+    },
+    {
+      "id": "ani-rss-plugin-plex",
+      "name": "Plex 刷新",
+      "author": "wushuo894",
+      "description": "Plex 媒体库刷新通知插件，支持指定媒体库名称或 ID、延迟刷新与强制刷新元数据。",
+      "owner": "wushuo894",
+      "repo": "ani-rss-plugin",
+      "version": "1.0.0",
+      "filename": "ani-rss-plugin-plex.jar",
+      "minVersion": "4.0.0",
+      "type": "notification",
+      "homepage": "https://github.com/wushuo894/ani-rss-plugin",
+      "tags": [
+        "通知",
+        "官方"
+      ]
     }
   ]
 }
