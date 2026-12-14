@@ -385,6 +385,22 @@
       "tags": [
         "WebUI"
       ]
+    },
+    {
+      "id": "ani-rss-old-webui",
+      "name": "ANI-RSS Old WebUI",
+      "author": "ssr20001",
+      "description": "ANI-RSS 旧版界面，支持切换到随包新版界面",
+      "owner": "ssr20001",
+      "repo": "ani-rss-old-webui",
+      "version": "2.0.0",
+      "filename": "ani-rss-old-webui.jar",
+      "minVersion": "4.0.0",
+      "type": "webui",
+      "homepage": "https://github.com/ssr20001/ani-rss-old-webui",
+      "tags": [
+        "WebUI"
+      ]
     }
   ]
 }
