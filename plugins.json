@@ -13,9 +13,9 @@
       "description": "Gopeed（够快下载器）下载器插件，支持 Basic Auth 与 X-Api-Token 鉴权。",
       "owner": "wushuo894",
       "repo": "ani-rss-plugin",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "filename": "ani-rss-plugin-gopeed.jar",
-      "minVersion": "4.0.0",
+      "minVersion": "4.0.3",
       "type": "download",
       "homepage": "https://github.com/wushuo894/ani-rss-plugin",
       "tags": [
@@ -64,9 +64,9 @@
       "description": "Deluge Web UI 下载器插件，基于 JSON-RPC 接口，支持种子/磁力下载、任务查询、删除、重命名、修改保存路径与 Label 标签。",
       "owner": "wushuo894",
       "repo": "ani-rss-plugin",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "filename": "ani-rss-plugin-deluge.jar",
-      "minVersion": "4.0.0",
+      "minVersion": "4.0.3",
       "type": "download",
       "homepage": "https://github.com/wushuo894/ani-rss-plugin",
       "tags": [
