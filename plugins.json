@@ -385,6 +385,22 @@
       "tags": [
         "WebUI"
       ]
+    },
+    {
+      "id": "ani-rss-plugin-openlist",
+      "name": "OpenList",
+      "author": "KKKKeybird",
+      "description": "OpenList 离线下载、云端整理、任务恢复与文件校验。ANI-RSS v4.0.3 支持自定义下载设置表单。",
+      "owner": "KKKKeybird",
+      "repo": "ani-rss-plugin-openlist",
+      "version": "1.0.1",
+      "filename": "ani-rss-plugin-openlist.jar",
+      "minVersion": "4.0.2",
+      "homepage": "https://github.com/KKKKeybird/ani-rss-plugin-openlist",
+      "type": "download",
+      "tags": [
+        "下载器"
+      ]
     }
   ]
 }
