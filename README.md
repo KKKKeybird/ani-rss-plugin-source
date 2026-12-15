@@ -1,8 +1,10 @@
 # ANI-RSS Plugin Source
 
-`ani-rss` 官方与社区插件源索引仓库，参考 `ani-rss-css` 的 `themes.json` 规范设计，提供统一的 `plugins.json` 清单供 `ani-rss` 检索、校验最低版本以及通过 GitHub Release 拉取与更新插件。
+`ani-rss` 官方与社区插件源索引仓库，提供统一的 `plugins.json` 清单供 `ani-rss` 检索、校验最低版本以及通过 GitHub Release 拉取与更新插件。
 
-默认线上索引地址：`https://ani-rss-plugin-source.wushuo.top/plugins.json`
+- 默认线上索引地址：`https://ani-rss-plugin-source.wushuo.top/plugins.json`
+- 官方插件开发文档：[https://docs.wushuo.top/dev/plugin](https://docs.wushuo.top/dev/plugin)
+- 官方插件示例项目：[https://github.com/wushuo894/ani-rss-plugin](https://github.com/wushuo894/ani-rss-plugin)
 
 ## 目录结构
 
@@ -64,7 +66,9 @@ ani-rss-plugin-source/
 
 ## 提交第三方插件
 
-1. 确保你的插件 JAR 根目录包含合法的 `plugin.json`（含 `type`、`version`、`minVersion` 等字段），并在 GitHub Release 上传与 `filename` 完全同名的 `.jar` 附件。
+> 开发插件前可先查阅 [插件开发文档](https://docs.wushuo.top/dev/plugin) 并参考 [官方插件示例项目](https://github.com/wushuo894/ani-rss-plugin)。
+
+1. 确保你的插件 JAR 根目录包含合法的 `plugin.json`（含 `name`、`type`、`version`、`minVersion` 等字段），并在 GitHub Release 上传与 `filename` 完全同名的 `.jar` 附件。
 2. Fork 本仓库并在 `plugins.json` 的 `plugins` 数组中添加插件信息。
 3. 本地运行校验脚本确认格式无误：
    ```bash
